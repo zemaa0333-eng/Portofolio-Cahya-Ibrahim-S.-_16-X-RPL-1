@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cahya Ibrahim Saputro | Portfolio</title>
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Styling Tambahan untuk Google Translate agar rapi dan tidak merusak layout -->
+    <style>
+        .language-switcher {
+            display: flex;
+            align-items: center;
+        }
+        /* Menyembunyikan banner atas bawaan Google Translate */
+        .goog-te-banner-frame.skiptranslate {
+            display: none !important;
+        }
+        body {
+            top: 0px !important;
+        }
+        /* Styling kotak pilihan bahasa */
+        .goog-te-combo {
+            background-color: #1f242d;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9rem;
+            cursor: pointer;
+            outline: none;
+        }
+        .goog-te-combo option {
+            background-color: #1f242d;
+            color: #ffffff;
+        }
+        /* Menghilangkan teks/logo Google yang mengganggu */
+        .goog-logo-link, .VIpgJd-ZVi9od-ORHb {
+            display: none !important;
+        }
+        #goog-gt-tt, .goog-te-balloon-frame {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Efek Cahaya Latar Belakang -->
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <!-- LOGO -->
+            <a href="#home" class="logo">
+                Cahya<span>.</span>
+            </a>
+
+            <!-- MENU HAMBURGER -->
+            <button
+                class="menu-toggle"
+                id="menu-icon"
+                type="button"
+                aria-label="Buka navigasi"
+                aria-expanded="false"
+                aria-controls="navbar">
+                <i class="bx bx-menu"></i>
+            </button>
+
+            <!-- NAVBAR -->
+            <nav class="navbar" id="navbar" aria-label="Navigasi utama">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#sertifikat" class="nav-link">Sertifikat</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- GOOGLE TRANSLATE -->
+            <div class="language-switcher">
+                <div id="google_translate_element"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section class="home section" id="home">
+            <div class="container home-grid">
+                <div class="home-content reveal">
+                    <span class="hero-badge">
+                        <i class="bx bxs-circle"></i> Siswa X RPL 1 • SMK Krian 1 Sidoarjo
+                    </span>
+                    <p class="hero-greeting">Halo, Nama Saya</p>
+                    <h1>Cahya Ibrahim <span>Saputro</span></h1>
+                    <h2 class="hero-role">
+                        Saya Adalah <span class="multiple-text" id="typed-text"></span><span class="cursor" aria-hidden="true">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Saya merupakan siswa SMK Krian 1 Sidoarjo, kelas X, jurusan Rekayasa Perangkat Lunak (RPL).
+                        Saya mempunyai banyak pengalaman dalam bidang olahraga, khususnya sepak bola dan futsal. Saya memiliki ketertarikan pada teknologi, game, dan investasi. Sebagai pelajar RPL, saya terus belajar dan mengembangkan kemampuan di bidang teknologi, khususnya dalam membangun website dan aplikasi untuk menyebarkan ilmu tentang dunia olahraga kepada semua orang.
+                    </p>
+
+                    <div class="social-media" aria-label="Media sosial">
+                        <a href="https://wa.me/6282330853346" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                            <i class="bx bxl-whatsapp"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@chyrazwa?_r=1&_t=ZS-9BsR8coz3zy" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+                            <i class="bx bxl-tiktok"></i>
+                        </a>
+                        <a href="https://www.instagram.com/byimxz?evlk=NGs5cm1kYmlwZTdv" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                            <i class="bx bxl-instagram-alt"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/cahya-ibrahim-saputro-898309422?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="bx bxl-linkedin"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">
+                            Hubungi Saya <i class="bx bx-send"></i>
+                        </a>
+                        <a href="./asset/cv.pdf" class="btn btn-outline" download="CV-Cahya-Ibrahim-Saputro.pdf">
+                            <i class="bx bx-download"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home-img reveal">
+                    <div class="img-halo">
+                        <img src="asset/menu.png" alt="Cahya Ibrahim Saputro">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section section-alt" id="about">
+            <div class="container about-grid">
+                <div class="about-img reveal">
+                    <div class="about-frame">
+                        <img src="asset/foto2.png" alt="Cahya Ibrahim Saputro">
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="section-tag">Tentang Saya</span>
+                    <h2 class="heading heading-left">About <span>Me</span></h2>
+                    <h3>Frontend Developer &amp; Tech Enthusiast</h3>
+                    <p>
+                        Saya adalah pribadi yang disiplin, tidak mudah menyerah, dan mandiri. Saya terbiasa menyelesaikan masalah sendiri sebelum meminta pertolongan dari orang lain. Saya sangat percaya bahwa "Usaha tidak Menghianati Hasil".
+                    </p>
+                    <p>
+                        Saya memiliki cita-cita menjadi pemain timnas futsal Indonesia yang sukses dan menjadi kebanggaan bagi bangsa dan terutama orang tua. Untuk mewujudkannya, saya terus berlatih mengasah skill, memperbanyak pengalaman, jam bermain, dan memanfaatkan setiap peluang untuk belajar hal yang baru.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <strong>X RPL 1</strong>
+                            <span>SMK Krian 1 Sidoarjo</span>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>Fokus</strong>
+                            <span>Web Dev &amp; UI/UX</span>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>Minat</strong>
+                            <span>Teknologi, Game &amp; Olahraga</span>
+                        </div>
+                    </div>
+
+                    <a href="#portfolio" class="btn btn-primary">Lihat Project Saya</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Layanan &amp; Keahlian</span>
+                    <h2 class="heading">Our <span>Services</span></h2>
+                </div>
+
+                <div class="services-container">
+                    <article class="services-box reveal">
+                        <div class="service-icon">
+                            <i class="bx bx-code-alt"></i>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Membangun website responsif, cepat, dan interaktif menggunakan teknologi web modern agar nyaman diakses di semua perangkat.</p>
+                        <a href="#contact" class="service-link">Diskusi Proyek <i class="bx bx-right-arrow-alt"></i></a>
+                    </article>
+
+                    <article class="services-box reveal">
+                        <div class="service-icon">
+                            <i class="bx bxs-paint"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Merancang antarmuka pengguna yang rapi, estetik, dan intuitif untuk menciptakan pengalaman pengguna yang nyaman.</p>
+                        <a href="#contact" class="service-link">Diskusi Proyek <i class="bx bx-right-arrow-alt"></i></a>
+                    </article>
+
+                    <article class="services-box reveal">
+                        <div class="service-icon">
+                            <i class="bx bx-bar-chart-alt"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Membantu memperkenalkan dan memasarkan produk ke jangkauan audiens yang lebih luas secara terukur melalui kanal digital.</p>
+                        <a href="#contact" class="service-link">Diskusi Proyek <i class="bx bx-right-arrow-alt"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO SECTION -->
+        <section class="portfolio section section-alt" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Karya &amp; Tugas Pilihan</span>
+                    <h2 class="heading">Latest <span>Projects</span></h2>
+                </div>
+
+                <div class="portfolio-container">
+                    <!-- PROJECT TANAMAN 1 -->
+                    <article class="portfolio-box plant-project reveal" data-project="tanaman1" tabindex="0" role="button" aria-label="Buka detail proyek Menanam Kangkung">
+                        <div class="portfolio-thumb">
+                            <img src="asset/kangkung.png" alt="Proyek Menanam Kangkung Mapel PPLG">
+                            <span class="portfolio-badge">PPLG • Ketahanan Pangan</span>
+                        </div>
+                        <div class="portfolio-body">
+                            <h3>Menanam Kangkung: Tugas Ketahanan Pangan Mapel PPLG</h3>
+                            <p>Budidaya kangkung praktis sebagai tugas ketahanan pangan untuk mendukung kemandirian pangan di lingkungan sekolah.</p>
+                            <button type="button" class="project-btn" data-project="tanaman1">
+                                Lihat Detail <i class="bx bx-info-circle"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- PROJECT TANAMAN 2 -->
+                    <article class="portfolio-box plant-project reveal" data-project="tanaman2" tabindex="0" role="button" aria-label="Buka detail proyek Menanam 10 Jenis TOGA">
+                        <div class="portfolio-thumb">
+                            <img src="asset/toga.png" alt="Proyek Menanam 10 Jenis Tanaman Obat Keluarga TOGA">
+                            <span class="portfolio-badge">Lingkungan • TOGA</span>
+                        </div>
+                        <div class="portfolio-body">
+                            <h3>Menanam 10 Jenis TOGA: Projek Kesehatan Mandiri dan Lingkungan</h3>
+                            <p>Pemanfaatan lahan melalui budidaya 10 Tanaman Obat Keluarga yang dipadukan dengan edukasi digital.</p>
+                            <button type="button" class="project-btn" data-project="tanaman2">
+                                Lihat Detail <i class="bx bx-info-circle"></i>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATE SECTION -->
+        <section class="certificates section" id="sertifikat">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Pencapaian Saya</span>
+                    <h2 class="heading">My <span>Certificates</span></h2>
+                </div>
+                
+                <div class="certificate-list">
+                    <!-- Futsal -->
+                    <div class="certificate-item reveal">
+                        <a href="asset/sertifikat1.png" target="_blank">
+                            <img src="asset/sertifikat1.png" alt="Sertifikat Futsal">
+                        </a>
+                        <div class="certificate-info">
+                            <div class="certificate-meta">
+                                <span>Penghargaan</span>
+                                <span>2026</span>
+                            </div>
+                            <h3>Ajang Turnamen Futsal SMAMDELA</h3>
+                            <p>Meraih Juara 4 dalam cabang olahraga Futsal putra pada kegiatan Turnamen Futsal SMAMDELA 2K26.</p>
+                            <div class="certificate-bottom">
+                                <span>ID: -</span>
+                                <a href="asset/sertifikat1.png" target="_blank">Detail ↗️</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HTML -->
+                    <div class="certificate-item reveal">
+                        <a href="asset/sertifikat4.jpg" target="_blank">
+                            <img src="asset/sertifikat4.jpg" alt="Sertifikat Introduction to HTML">
+                        </a>
+                        <div class="certificate-info">
+                            <div class="certificate-meta">
+                                <span>SoloLearn</span>
+                                <span>30 November 2026</span>
+                            </div>
+                            <h3>Introduction to HTML</h3>
+                            <p>Mempelajari dasar pembuatan halaman web menggunakan HTML, meliputi struktur dokumen, tautan, media, tabel, dan formulir.</p>
+                            <div class="certificate-bottom">
+                                <span>ID: CC-ZUYQMH7H</span>
+                                <a href="asset/sertifikat4.jpg" target="_blank">Detail ↗️</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CSS -->
+                    <div class="certificate-item reveal">
+                        <a href="asset/sertifikat3.jpg" target="_blank">
+                            <img src="asset/sertifikat3.jpg" alt="Sertifikat Introduction to CSS">
+                        </a>
+                        <div class="certificate-info">
+                            <div class="certificate-meta">
+                                <span>SoloLearn</span>
+                                <span>1 Desember 2026</span>
+                            </div>
+                            <h3>Introduction to CSS</h3>
+                            <p>Mempelajari dasar mengatur tampilan dan desain halaman web menggunakan CSS.</p>
+                            <div class="certificate-bottom">
+                                <span>ID: CC-IDPSLASO</span>
+                                <a href="asset/sertifikat3.jpg" target="_blank">Detail ↗️</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact section-alt" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Terhubung Dengan Saya</span>
+                    <h2 class="heading">Contact <span>Me!</span></h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info & Social Links -->
+                    <div class="contact-info reveal">
+                        <h3>Mari Berkolaborasi</h3>
+                        <p>Punya ide proyek website, kolaborasi tugas, atau ingin berdiskusi soal teknologi? Hubungi saya lewat formulir atau langsung melalui tautan di bawah ini.</p>
+
+                        <div class="contact-links">
+                            <a href="https://www.linkedin.com/in/cahya-ibrahim-saputro-898309422?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-card">
+                                <i class="bx bxl-linkedin"></i>
+                                <div>
+                                    <strong>LinkedIn</strong>
+                                    <span>Terhubung secara profesional</span>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/6282330853346" target="_blank" rel="noopener noreferrer" class="contact-card">
+                                <i class="bx bxl-whatsapp"></i>
+                                <div>
+                                    <strong>WhatsApp</strong>
+                                    <span>+62 823-3085-3346</span>
+                                </div>
+                            </a>
+                            <a href="https://www.instagram.com/byimxz?knvt=NGs5cm1kYmlwZTdv" target="_blank" rel="noopener noreferrer" class="contact-card">
+                                <i class="bx bxl-instagram-alt"></i>
+                                <div>
+                                    <strong>Instagram</strong>
+                                    <span>@byimxz</span>
+                                </div>
+                            </a>
+                            <a href="https://www.tiktok.com/@chyrazwa?_r=1&_t=ZS-9BshdktkJIC" target="_blank" rel="noopener noreferrer" class="contact-card">
+                                <i class="bx bxl-tiktok"></i>
+                                <div>
+                                    <strong>TikTok</strong>
+                                    <span>@chyrazwa</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form reveal" id="contactForm" novalidate>
+                        <div class="input-box">
+                            <input type="text" id="fullName" name="fullName" placeholder="Nama Lengkap" required>
+                            <input type="email" id="email" name="email" placeholder="Alamat Email" required>
+                        </div>
+                        <div class="input-box">
+                            <input type="tel" id="phone" name="phone" placeholder="Nomor WhatsApp / HP">
+                            <input type="text" id="subject" name="subject" placeholder="Subjek Pesan" required>
+                        </div>
+                        <textarea id="message" name="message" rows="6" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Kirim Pesan <i class="bx bx-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-text">Copyright &copy; 2026 <span>Cahya Ibrahim Saputro</span>. All Rights Reserved.</p>
+
+            <div class="footer-actions">
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/cahya-ibrahim-saputro-898309422" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+                    <a href="https://www.instagram.com/byimxz?jplx=NGs5cm1kYmlwZTdv" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i></a>
+                    <a href="https://www.tiktok.com/@chyrazwa?_r=1&_t=ZS-9BssdJqn37h" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="bx bxl-tiktok"></i></a>
+                    <a href="https://wa.me/6282330853346" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+                </div>
+                <a href="#home" class="footer-iconTop" aria-label="Kembali ke atas">
+                    <i class="bx bx-up-arrow-alt"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- POPUP / MODAL PROJECT -->
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="project-modal-content">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Tutup popup">&times;</button>
+            <img src="" alt="" class="modal-img" id="modalImage">
+            <span class="modal-category" id="modalCategory"></span>
+            <h3 id="modalTitle">Project</h3>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Google Translate Inisialisasi & Fungsi -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'id',
+                includedLanguages: 'id,en',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <!-- Script Eksternal Google Translate (Wajib Online/Tersambung Internet) -->
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
